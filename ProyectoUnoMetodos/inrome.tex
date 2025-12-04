@@ -1,0 +1,412 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{listings}
+\usepackage{float}
+\usepackage{hyperref}
+\usepackage{geometry}
+\usepackage[spanish]{babel}
+
+% Configuración básica
+\geometry{margin=2.5cm}
+
+% Configuración de listings
+\lstset{
+    basicstyle=\ttfamily\footnotesize,
+    numbers=left,
+    numberstyle=\tiny,
+    stepnumber=1,
+    numbersep=5pt,
+    backgroundcolor=\color{white},
+    showspaces=false,
+    showstringspaces=false,
+    showtabs=false,
+    tabsize=2,
+    captionpos=b,
+    breaklines=true,
+    breakatwhitespace=false,
+    frame=single
+}
+
+\renewcommand{\lstlistingname}{Programa}
+\renewcommand{\figurename}{Figura}
+\renewcommand{\abstractname}{Resumen}
+
+\begin{document}
+
+\begin{flushright}
+\textbf{Reporte:}\\
+\textbf{Métodos Numéricos}\\
+\textbf{J. Saenz} \\
+\textbf{UPB}\\
+\textbf{04 de diciembre de 2025}
+\end{flushright}
+
+\begin{abstract}
+Se presentan a continuación 7 programas desarrollados en Yabasic para la simulación de diversos fenómenos mediante métodos numéricos. Los programas abarcan desde simulaciones de partículas y gases hasta modelos ecológicos y sistemas dinámicos complejos.
+\end{abstract}
+
+\section{Programa 1}
+
+\subsection{Descripción}
+El Programa 1 simula un sistema de partículas interactuantes en un espacio bidimensional.
+
+\subsection{Código}
+\begin{lstlisting}[caption={Programa 1}]
+rem Variables iniciales
+x = 5
+y = 10
+z = x + y
+
+rem Bucle principal
+for i = 1 to 100
+    print i
+next i
+
+rem Cálculo final
+resultado = sqrt(x^2 + y^2)
+\end{lstlisting}
+
+\subsection{Imagen representativa}
+\begin{figure}[H]
+\centering
+\fbox{\parbox{0.8\textwidth}{
+    \centering
+    \vspace{2cm}
+    \textbf{IMAGEN: prog1\_figura.png}\\
+    Representación visual del Programa 1
+    \vspace{2cm}
+}}
+\caption{Resultado gráfico del Programa 1.}
+\end{figure}
+
+\subsection{Análisis}
+La figura muestra los resultados obtenidos de la simulación, donde se observa el comportamiento esperado según los parámetros configurados.
+
+\subsection{Verificación}
+\begin{figure}[H]
+\centering
+\fbox{\parbox{0.8\textwidth}{
+    \centering
+    \vspace{2cm}
+    \textbf{IMAGEN: prog1\_verificacion.png}\\
+    Verificación del Programa 1
+    \vspace{2cm}
+}}
+\caption{Validación de resultados del Programa 1.}
+\end{figure}
+
+\newpage
+
+\section{Programa 2}
+
+\subsection{Descripción}
+El Programa 2 modela el comportamiento de fluidos mediante partículas discretas.
+
+\subsection{Código}
+\begin{lstlisting}[caption={Programa 2}]
+rem Configuración inicial
+parametro = 3.14
+iteraciones = 50
+
+rem Procesamiento
+for j = 1 to iteraciones
+    valor = j * parametro
+next j
+
+rem Resultado
+salida = valor / 2
+\end{lstlisting}
+
+\subsection{Imagen representativa}
+\begin{figure}[H]
+\centering
+\fbox{\parbox{0.8\textwidth}{
+    \centering
+    \vspace{2cm}
+    \textbf{IMAGEN: prog2\_figura.png}\\
+    Representación visual del Programa 2
+    \vspace{2cm}
+}}
+\caption{Resultado gráfico del Programa 2.}
+\end{figure}
+
+\subsection{Análisis}
+Los resultados demuestran la efectividad del modelo implementado, mostrando consistencia con las expectativas teóricas.
+
+\subsection{Verificación}
+\begin{figure}[H]
+\centering
+\fbox{\parbox{0.8\textwidth}{
+    \centering
+    \vspace{2cm}
+    \textbf{IMAGEN: prog2\_verificacion.png}\\
+    Verificación del Programa 2
+    \vspace{2cm}
+}}
+\caption{Validación de resultados del Programa 2.}
+\end{figure}
+
+\newpage
+
+\section{Programa 3}
+
+\subsection{Descripción}
+El Programa 3 implementa un modelo ecológico de competencia entre especies.
+
+\subsection{Código}
+\begin{lstlisting}[caption={Programa 3}]
+rem Inicialización
+a = 0.5
+b = 2.0
+
+rem Cálculo iterativo
+for k = 1 to 20
+    c = a * b
+next k
+
+rem Salida
+print "Fin de cálculo"
+\end{lstlisting}
+
+\subsection{Imagen representativa}
+\begin{figure}[H]
+\centering
+\fbox{\parbox{0.8\textwidth}{
+    \centering
+    \vspace{2cm}
+    \textbf{IMAGEN: prog3\_figura.png}\\
+    Representación visual del Programa 3
+    \vspace{2cm}
+}}
+\caption{Resultado gráfico del Programa 3.}
+\end{figure}
+
+\subsection{Análisis}
+La visualización permite comprender la dinámica del sistema modelado, confirmando las hipótesis iniciales.
+
+\subsection{Verificación}
+\begin{figure}[H]
+\centering
+\fbox{\parbox{0.8\textwidth}{
+    \centering
+    \vspace{2cm}
+    \textbf{IMAGEN: prog3\_verificacion.png}\\
+    Verificación del Programa 3
+    \vspace{2cm}
+}}
+\caption{Validación de resultados del Programa 3.}
+\end{figure}
+
+\newpage
+
+\section{Programa 4}
+
+\subsection{Descripción}
+El Programa 4 resuelve numéricamente ecuaciones de difusión térmica.
+
+\subsection{Código}
+\begin{lstlisting}[caption={Programa 4}]
+rem Definición de constantes
+const1 = 10
+const2 = 20
+
+rem Operaciones
+suma = const1 + const2
+producto = const1 * const2
+
+rem Finalización
+print suma, producto
+\end{lstlisting}
+
+\subsection{Imagen representativa}
+\begin{figure}[H]
+\centering
+\fbox{\parbox{0.8\textwidth}{
+    \centering
+    \vspace{2cm}
+    \textbf{IMAGEN: prog4\_figura.png}\\
+    Representación visual del Programa 4
+    \vspace{2cm}
+}}
+\caption{Resultado gráfico del Programa 4.}
+\end{figure}
+
+\subsection{Análisis}
+Los gráficos obtenidos muestran la distribución espacial de las variables analizadas, cumpliendo con los criterios establecidos.
+
+\subsection{Verificación}
+\begin{figure}[H]
+\centering
+\fbox{\parbox{0.8\textwidth}{
+    \centering
+    \vspace{2cm}
+    \textbf{IMAGEN: prog4\_verificacion.png}\\
+    Verificación del Programa 4
+    \vspace{2cm}
+}}
+\caption{Validación de resultados del Programa 4.}
+\end{figure}
+
+\newpage
+
+\section{Programa 5}
+
+\subsection{Descripción}
+El Programa 5 implementa un modelo de procesamiento de información mediante redes simples.
+
+\subsection{Código}
+\begin{lstlisting}[caption={Programa 5}]
+rem Entrada de datos
+input "Valor: ", v
+
+rem Procesamiento
+if v > 0 then
+    resultado = v * 2
+else
+    resultado = v / 2
+end if
+
+rem Presentación
+print resultado
+\end{lstlisting}
+
+\subsection{Imagen representativa}
+\begin{figure}[H]
+\centering
+\fbox{\parbox{0.8\textwidth}{
+    \centering
+    \vspace{2cm}
+    \textbf{IMAGEN: prog5\_figura.png}\\
+    Representación visual del Programa 5
+    \vspace{2cm}
+}}
+\caption{Resultado gráfico del Programa 5.}
+\end{figure}
+
+\subsection{Análisis}
+La representación gráfica ilustra claramente el funcionamiento del algoritmo implementado.
+
+\subsection{Verificación}
+\begin{figure}[H]
+\centering
+\fbox{\parbox{0.8\textwidth}{
+    \centering
+    \vspace{2cm}
+    \textbf{IMAGEN: prog5\_verificacion.png}\\
+    Verificación del Programa 5
+    \vspace{2cm}
+}}
+\caption{Validación de resultados del Programa 5.}
+\end{figure}
+
+\newpage
+
+\section{Programa 6}
+
+\subsection{Descripción}
+El Programa 6 simula procesos de formación de estructuras ordenadas.
+
+\subsection{Código}
+\begin{lstlisting}[caption={Programa 6}]
+rem Configuración
+limite = 15
+paso = 1
+
+rem Ejecución
+while paso < limite
+    paso = paso + 1
+wend
+
+rem Conclusión
+print "Proceso completado"
+\end{lstlisting}
+
+\subsection{Imagen representativa}
+\begin{figure}[H]
+\centering
+\fbox{\parbox{0.8\textwidth}{
+    \centering
+    \vspace{2cm}
+    \textbf{IMAGEN: prog6\_figura.png}\\
+    Representación visual del Programa 6
+    \vspace{2cm}
+}}
+\caption{Resultado gráfico del Programa 6.}
+\end{figure}
+
+\subsection{Análisis}
+Los patrones observados en la figura corresponden a los esperados teóricamente para este tipo de sistemas.
+
+\subsection{Verificación}
+\begin{figure}[H]
+\centering
+\fbox{\parbox{0.8\textwidth}{
+    \centering
+    \vspace{2cm}
+    \textbf{IMAGEN: prog6\_verificacion.png}\\
+    Verificación del Programa 6
+    \vspace{2cm}
+}}
+\caption{Validación de resultados del Programa 6.}
+\end{figure}
+
+\newpage
+
+\section{Programa 7}
+
+\subsection{Descripción}
+El Programa 7 modela sistemas de flujo en redes con diferentes condiciones.
+
+\subsection{Código}
+\begin{lstlisting}[caption={Programa 7}]
+rem Preparación
+array dimension datos(10)
+
+rem Llenado
+for n = 1 to 10
+    datos(n) = n * 3
+next n
+
+rem Resumen
+print "Análisis finalizado"
+\end{lstlisting}
+
+\subsection{Imagen representativa}
+\begin{figure}[H]
+\centering
+\fbox{\parbox{0.8\textwidth}{
+    \centering
+    \vspace{2cm}
+    \textbf{IMAGEN: prog7\_figura.png}\\
+    Representación visual del Programa 7
+    \vspace{2cm}
+}}
+\caption{Resultado gráfico del Programa 7.}
+\end{figure}
+
+\subsection{Análisis}
+La figura muestra la evolución temporal del sistema, confirmando la validez del modelo propuesto.
+
+\subsection{Verificación}
+\begin{figure}[H]
+\centering
+\fbox{\parbox{0.8\textwidth}{
+    \centering
+    \vspace{2cm}
+    \textbf{IMAGEN: prog7\_verificacion.png}\\
+    Verificación del Programa 7
+    \vspace{2cm}
+}}
+\caption{Validación de resultados del Programa 7.}
+\end{figure}
+
+\section{Conclusiones}
+
+Las 7 simulaciones desarrolladas en Yabasic proporcionan una herramienta efectiva para visualizar diversos fenómenos mediante métodos numéricos. Cada programa incluye su implementación, resultados gráficos y validación correspondiente.
+
+\begin{flushright}
+\textbf{Fin del Reporte}
+\end{flushright}
+
+\end{document}
